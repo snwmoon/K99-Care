@@ -1,0 +1,42 @@
+[
+  {
+    "model": "search.article",
+    "pk": 1,
+    "fields": {
+      "title": "Coffee marks on a wool coat",
+      "garment": "coat",
+      "fabric": "wool",
+      "stain": "coffee"
+    }
+  },
+  {
+    "model": "search.article",
+    "pk": 2,
+    "fields": {
+      "title": "Ink on a wool coat",
+      "garment": "coat",
+      "fabric": "wool",
+      "stain": "ink"
+    }
+  },
+  {
+    "model": "search.article",
+    "pk": 3,
+    "fields": {
+      "title": "Coffee on a cotton coat",
+      "garment": "coat",
+      "fabric": "cotton",
+      "stain": "coffee"
+    }
+  },
+  {
+    "model": "search.article",
+    "pk": 4,
+    "fields": {
+      "title": "Coffee marks on a wool scarf",
+      "garment": "scarf",
+      "fabric": "wool",
+      "stain": "coffee"
+    }
+  }
+]
