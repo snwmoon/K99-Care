@@ -1,0 +1,166 @@
+[
+  {
+    "model": "k99.article",
+    "pk": 1,
+    "fields": {
+      "title": "Coffee marks on a wool coat",
+      "summary": "Brown spots on a sleeve with a silk lining.",
+      "garment": "coat",
+      "fabric": "wool",
+      "lining": "silk",
+      "stain": "coffee",
+      "color": "navy"
+    }
+  },
+  {
+    "model": "k99.article",
+    "pk": 2,
+    "fields": {
+      "title": "Ink on a wool coat",
+      "summary": "Blue pen marks near the cuff.",
+      "garment": "coat",
+      "fabric": "wool",
+      "lining": "",
+      "stain": "ink",
+      "color": "gray"
+    }
+  },
+  {
+    "model": "k99.article",
+    "pk": 3,
+    "fields": {
+      "title": "Coffee on a cotton coat",
+      "summary": "Coffee marks near a pocket seam.",
+      "garment": "coat",
+      "fabric": "cotton",
+      "lining": "",
+      "stain": "coffee",
+      "color": "white"
+    }
+  },
+  {
+    "model": "k99.article",
+    "pk": 4,
+    "fields": {
+      "title": "Coffee marks on a wool scarf",
+      "summary": "A narrow line of spots along the fringe.",
+      "garment": "scarf",
+      "fabric": "wool",
+      "lining": "",
+      "stain": "coffee",
+      "color": "blue"
+    }
+  },
+  {
+    "model": "k99.article",
+    "pk": 5,
+    "fields": {
+      "title": "Water marks on a raincoat",
+      "summary": "Spots along a dark collar.",
+      "garment": "coat",
+      "fabric": "nylon",
+      "lining": "cotton",
+      "stain": "water",
+      "color": "navy"
+    }
+  },
+  {
+    "model": "k99.article",
+    "pk": 6,
+    "fields": {
+      "title": "Pen marks on a jacket",
+      "summary": "Ink on the wool lining of a cotton jacket.",
+      "garment": "jacket",
+      "fabric": "cotton",
+      "lining": "wool",
+      "stain": "ink",
+      "color": "black"
+    }
+  },
+  {
+    "model": "k99.article",
+    "pk": 7,
+    "fields": {
+      "title": "Coffee on a shirt",
+      "summary": "Small dark marks on the collar.",
+      "garment": "shirt",
+      "fabric": "linen",
+      "lining": "",
+      "stain": "coffee",
+      "color": "white"
+    }
+  },
+  {
+    "model": "k99.article",
+    "pk": 8,
+    "fields": {
+      "title": "Oil on a wool jacket",
+      "summary": "A patch on the front of a double-layer jacket.",
+      "garment": "jacket",
+      "fabric": "wool",
+      "lining": "wool",
+      "stain": "oil",
+      "color": "gray"
+    }
+  },
+  {
+    "model": "k99.question",
+    "pk": 1,
+    "fields": {
+      "article": 1,
+      "topic": "fabric",
+      "prompt": "Which fabric is the lining?",
+      "answer": "The coat has a wool shell and a silk lining."
+    }
+  },
+  {
+    "model": "k99.question",
+    "pk": 2,
+    "fields": {
+      "article": 1,
+      "topic": "stain",
+      "prompt": "Where are the coffee marks?",
+      "answer": "The record identifies the sleeve."
+    }
+  },
+  {
+    "model": "k99.question",
+    "pk": 3,
+    "fields": {
+      "article": 3,
+      "topic": "search",
+      "prompt": "How can I exclude wool coats?",
+      "answer": "Select cotton as the fabric and coat as the garment for this example."
+    }
+  },
+  {
+    "model": "k99.question",
+    "pk": 4,
+    "fields": {
+      "article": 6,
+      "topic": "fabric",
+      "prompt": "Why does this cotton jacket match wool?",
+      "answer": "The search checks both the shell and the lining."
+    }
+  },
+  {
+    "model": "k99.question",
+    "pk": 5,
+    "fields": {
+      "article": 8,
+      "topic": "search",
+      "prompt": "Will a jacket with two wool layers appear twice?",
+      "answer": "The search returns one row per article."
+    }
+  },
+  {
+    "model": "k99.question",
+    "pk": 6,
+    "fields": {
+      "article": 4,
+      "topic": "stain",
+      "prompt": "Which part of the scarf has spots?",
+      "answer": "The article describes marks along the fringe."
+    }
+  }
+]

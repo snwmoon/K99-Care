@@ -13,8 +13,10 @@ K99 Care helped dry cleaning professionals find advice in a large archive by nar
 
 ## Search example
 
-For a coffee stain on a wool coat, filtering by **coat** and **wool** narrows the [four fictional records](search/fixtures/examples.json) to two articles. Selecting **coffee** leaves one match.
+This repository presents an independently written Django app illustrating selected search features from the industry project. It uses [eight fictional articles and six questions](k99/fixtures/examples.json). All scoring weights are illustrative.
 
-The [Django model](search/models.py) defines the searchable fields. The [JSON endpoint](search/views.py) validates each request and passes it to the [query builder](search/queries.py), which combines filters with optional title keywords.
+- [Filter cases](k99/queries.py) by garment, fabric, stain, and color. A wool search checks both the outer fabric and lining.
+- [Rank matches](k99/ranking.py) by keyword placement. A title match earns more points than a summary match, and the response explains each score.
+- [Browse related questions](k99/views.py) by topic or [linked article](k99/models.py).
 
-This Django app is an independently written portfolio example. It contains no company source code or production records.
+For example, selecting **coat** and **wool** leaves two articles. Adding **coffee** narrows the results to *Coffee marks on a wool coat*.
